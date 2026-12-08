@@ -8,14 +8,20 @@ export default function BuildEvent({ onSubmit }) {
   return (
     <div className="build-event-page">
 
-      {/* HERO */}
+      {/* HERO SECTION */}
       <section className="build-event-hero">
         <div className="build-event-hero-text">
           <span>✦ YOUR DREAM. OUR CREATIVITY.</span>
-          <h1>Let's create a celebration <em>that feels like you.</em></h1>
+
+          <h1>
+            Let's create a celebration{" "}
+            <em>that feels like you.</em>
+          </h1>
+
           <p>
-            Every little detail matters. Tell us your vision, your colors,
-            and your dreams. We'll turn them into a beautiful memory.
+            Every little detail matters. Tell us your vision,
+            your colors, and your dreams. We'll turn them into
+            a beautiful memory.
           </p>
         </div>
 
@@ -23,13 +29,13 @@ export default function BuildEvent({ onSubmit }) {
           <img
             className="build-event-photo-main"
             src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=85"
-            alt="Beautiful decorated celebration"
+            alt="Elegant wedding decoration"
           />
 
           <img
             className="build-event-photo-small"
             src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=700&q=85"
-            alt="Colorful birthday celebration"
+            alt="Colorful birthday decoration"
           />
 
           <div className="build-event-photo-note">
@@ -44,14 +50,20 @@ export default function BuildEvent({ onSubmit }) {
 
         <div className="build-event-form-heading">
           <span>YOUR CELEBRATION DETAILS</span>
-          <h2>Bring your <em>vision to life.</em></h2>
-          <p>Share a few details with us to begin your special setup.</p>
+          <h2>
+            Bring your <em>vision to life.</em>
+          </h2>
+          <p>
+            Share a few details with us to begin your special setup.
+          </p>
         </div>
 
         <div className="build-event-form-layout">
 
-          {/* FORM */}
-          <form className="build-event-form" onSubmit={handleSubmit}>
+          <form
+            className="build-event-form"
+            onSubmit={handleSubmit}
+          >
 
             <div className="build-event-form-top">
               <span>✦ EVENT PLANNER</span>
@@ -71,7 +83,10 @@ export default function BuildEvent({ onSubmit }) {
 
               <div className="build-event-field">
                 <label>Event Date</label>
-                <input name="eventDate" type="date" />
+                <input
+                  name="eventDate"
+                  type="date"
+                />
               </div>
 
               <div className="build-event-field">
@@ -129,7 +144,10 @@ export default function BuildEvent({ onSubmit }) {
 
             </div>
 
-            <button className="build-event-submit" type="submit">
+            <button
+              className="build-event-submit"
+              type="submit"
+            >
               Send Your Event Idea <span>↗</span>
             </button>
 
@@ -139,20 +157,26 @@ export default function BuildEvent({ onSubmit }) {
 
           </form>
 
-          {/* SIDE PHOTO CARD */}
+          {/* SIDE IMAGE CARD */}
           <aside className="build-event-side-card">
 
             <img
               src="https://images.unsplash.com/photo-1464366400600-7168b8af4bc3?auto=format&fit=crop&w=900&q=85"
-              alt="Elegant event decoration"
+              alt="Beautiful event decoration"
             />
 
             <div className="build-event-side-content">
               <span>THE CELEBRIO EXPERIENCE</span>
-              <h3>Little details.<br />Big memories.</h3>
+
+              <h3>
+                Little details.
+                <br />
+                Big memories.
+              </h3>
+
               <p>
-                From dreamy themes to thoughtful finishing touches,
-                we make your celebration feel truly special.
+                From dreamy themes to thoughtful finishing
+                touches, we make your celebration feel truly special.
               </p>
 
               <div className="build-event-side-bottom">
@@ -165,7 +189,6 @@ export default function BuildEvent({ onSubmit }) {
 
         </div>
       </section>
-
     </div>
   );
 }
