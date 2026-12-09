@@ -25,7 +25,7 @@ const packages = [
   {
     name: "Anniversary",
     price: "₹6,000 onwards",
-    image: "https://images.unsplash.com/photo-1759335514530-43ac3c515a72?auto=format&fit=crop&w=800&q=80",
+    image:"https://images.unsplash.com/photo-1759335514530-43ac3c515a72?auto=format&fit=crop&w=800&q=80",
   },
 ];
 
@@ -109,7 +109,6 @@ function App() {
     const form = new FormData(e.target);
     const data = Object.fromEntries(form.entries());
 
-    // ADMIN TEAM LOGIN
     if (
       page === "teamLogin" &&
       data.account.trim().toLowerCase() === "admin@celebrio.com" &&
@@ -127,7 +126,6 @@ function App() {
       return;
     }
 
-    // STAFF TEAM LOGIN
     if (
       page === "teamLogin" &&
       data.account.trim().toUpperCase() === "ST001" &&
@@ -145,7 +143,6 @@ function App() {
       return;
     }
 
-    // CUSTOMER LOGIN / REGISTER
     if (page === "teamLogin") {
       setMessage("Invalid Team Login ID or password.");
       return;
@@ -337,7 +334,6 @@ function App() {
     }
   }
 
-  // CUSTOMER CANCELLATION
   async function cancelBooking(id) {
     const confirmed = window.confirm(
       "Are you sure you want to cancel this booking?"
@@ -430,7 +426,9 @@ function App() {
               defaultValue={customization?.event || ""}
               required
             >
-              <option value="" disabled>Select event</option>
+              <option value="" disabled>
+                Select event
+              </option>
               <option>Birthday</option>
               <option>Wedding</option>
               <option>Engagement</option>
@@ -447,7 +445,9 @@ function App() {
               defaultValue={customization?.theme || ""}
               required
             >
-              <option value="" disabled>Select theme</option>
+              <option value="" disabled>
+                Select theme
+              </option>
               <option>Floral</option>
               <option>Royal</option>
               <option>Minimalist</option>
@@ -519,14 +519,22 @@ function App() {
 
         {customization ? (
           <div className="booking-card">
-            <p><strong>Event:</strong> {customization.event}</p>
-            <p><strong>Theme:</strong> {customization.theme}</p>
-            <p><strong>Colours:</strong> {customization.colors}</p>
+            <p>
+              <strong>Event:</strong> {customization.event}
+            </p>
+            <p>
+              <strong>Theme:</strong> {customization.theme}
+            </p>
+            <p>
+              <strong>Colours:</strong> {customization.colors}
+            </p>
             <p>
               <strong>Decorations:</strong>{" "}
               {customization.decorations?.join(", ") || "None selected"}
             </p>
-            <p><strong>Your Ideas:</strong> {customization.ideas || "None"}</p>
+            <p>
+              <strong>Your Ideas:</strong> {customization.ideas || "None"}
+            </p>
 
             <button
               type="button"
@@ -588,11 +596,17 @@ function App() {
             {customization ? (
               <>
                 <input value={customization.event} readOnly />
-                <input type="hidden" name="event" value={customization.event} />
+                <input
+                  type="hidden"
+                  name="event"
+                  value={customization.event}
+                />
               </>
             ) : (
               <select name="event" defaultValue="" required>
-                <option value="" disabled>Select event</option>
+                <option value="" disabled>
+                  Select event
+                </option>
                 <option>Birthday</option>
                 <option>Wedding</option>
                 <option>Engagement</option>
@@ -627,7 +641,9 @@ function App() {
           <label>
             Budget
             <select name="budget" defaultValue="" required>
-              <option value="" disabled>Select budget</option>
+              <option value="" disabled>
+                Select budget
+              </option>
               <option>Below ₹5,000</option>
               <option>₹5,000 – ₹10,000</option>
               <option>₹10,000 – ₹25,000</option>
@@ -714,7 +730,9 @@ function App() {
           ) : (
             <>
               <span>Hi, {user.name}</span>
-              <button className="login-btn" onClick={logout}>Logout</button>
+              <button className="login-btn" onClick={logout}>
+                Logout
+              </button>
             </>
           )}
         </div>
@@ -724,17 +742,27 @@ function App() {
         <section className="hero">
           <div className="hero-content">
             <p className="eyebrow">WELCOME TO CELEBRIO</p>
-            <h1>Let's make your<br /><span>moments magical.</span></h1>
+            <h1>
+              Let's make your
+              <br />
+              <span>moments magical.</span>
+            </h1>
             <p className="hero-text">
               Beautiful event decorations, thoughtful details, and memories
               that last forever. Sign in to start planning your celebration.
             </p>
 
             <div className="hero-buttons">
-              <button className="primary-btn" onClick={() => go("register")}>
+              <button
+                className="primary-btn"
+                onClick={() => go("register")}
+              >
                 Get Started
               </button>
-              <button className="outline-btn" onClick={() => go("login")}>
+              <button
+                className="outline-btn"
+                onClick={() => go("login")}
+              >
                 Login
               </button>
             </div>
@@ -749,17 +777,27 @@ function App() {
           <section className="hero">
             <div className="hero-content">
               <p className="eyebrow">MAKE EVERY MOMENT MAGICAL</p>
-              <h1>Celebrations made<br /><span>beautiful.</span></h1>
+              <h1>
+                Celebrations made
+                <br />
+                <span>beautiful.</span>
+              </h1>
               <p className="hero-text">
                 We bring your special moments to life with beautiful
                 decorations, thoughtful details, and unforgettable memories.
               </p>
 
               <div className="hero-buttons">
-                <button className="primary-btn" onClick={() => go("packages")}>
+                <button
+                  className="primary-btn"
+                  onClick={() => go("packages")}
+                >
                   Explore Celebrations
                 </button>
-                <button className="outline-btn" onClick={() => go("booking")}>
+                <button
+                  className="outline-btn"
+                  onClick={() => go("booking")}
+                >
                   Book Your Event
                 </button>
               </div>
@@ -783,7 +821,10 @@ function App() {
                   <div className="event-card-content">
                     <h3>{item.name}</h3>
                     <p>{item.price}</p>
-                    <button className="text-btn" onClick={() => go("booking")}>
+                    <button
+                      className="text-btn"
+                      onClick={() => go("booking")}
+                    >
                       Book now →
                     </button>
                   </div>
@@ -792,7 +833,10 @@ function App() {
             </div>
 
             <div className="center">
-              <button className="outline-btn" onClick={() => go("packages")}>
+              <button
+                className="outline-btn"
+                onClick={() => go("packages")}
+              >
                 View All Celebrations
               </button>
             </div>
@@ -807,7 +851,10 @@ function App() {
                 Choose your event, share your ideas, and let us create a
                 beautiful setting for your celebration.
               </p>
-              <button className="primary-btn" onClick={() => go("build")}>
+              <button
+                className="primary-btn"
+                onClick={() => go("build")}
+              >
                 Build Your Event
               </button>
             </div>
@@ -830,7 +877,10 @@ function App() {
                 <div className="event-card-content">
                   <h3>{item.name}</h3>
                   <p>{item.price}</p>
-                  <button className="primary-btn" onClick={() => go("booking")}>
+                  <button
+                    className="primary-btn"
+                    onClick={() => go("booking")}
+                  >
                     Book This Package
                   </button>
                 </div>
@@ -861,7 +911,9 @@ function App() {
           <div className="section-heading">
             <p className="eyebrow">DESIGN YOUR CELEBRATION</p>
             <h2>Build Your Event</h2>
-            <p>Customize your decoration, theme, colours and special ideas.</p>
+            <p>
+              Customize your decoration, theme, colours and special ideas.
+            </p>
           </div>
 
           {message && <div className="success-message">{message}</div>}
@@ -885,7 +937,6 @@ function App() {
         </section>
       )}
 
-      {/* STAFF DASHBOARD */}
       {page === "staff" && isStaff && (
         <StaffDashboard
           bookings={getBookings()}
@@ -894,7 +945,6 @@ function App() {
         />
       )}
 
-      {/* ADMIN DASHBOARD */}
       {page === "admin" && isAdmin && (
         <AdminDashboard
           bookings={getBookings()}
@@ -902,7 +952,6 @@ function App() {
         />
       )}
 
-      {/* MY BOOKINGS */}
       {page === "mybookings" && (
         <section className="section page-section">
           <div className="section-heading">
@@ -917,7 +966,10 @@ function App() {
             <div className="empty-box">
               <h3>No bookings yet</h3>
               <p>Your submitted event requests will appear here.</p>
-              <button className="primary-btn" onClick={() => go("booking")}>
+              <button
+                className="primary-btn"
+                onClick={() => go("booking")}
+              >
                 Book an Event
               </button>
             </div>
@@ -926,22 +978,39 @@ function App() {
               {customerBookings.map((b) => {
                 const agreedAmount = Number(b.agreedAmount) || 0;
                 const amountPaid = Number(b.amountPaid) || 0;
-                const remainingBalance = Math.max(0, agreedAmount - amountPaid);
+                const remainingBalance = Math.max(
+                  0,
+                  agreedAmount - amountPaid
+                );
 
                 return (
                   <div className="booking-card" key={b.id}>
                     <div>
                       <h3>{b.event}</h3>
-                      <p><strong>Name:</strong> {b.name}</p>
-                      <p><strong>Date:</strong> {b.date}</p>
-                      <p><strong>Guests:</strong> {b.guests}</p>
-                      <p><strong>Budget:</strong> {b.budget}</p>
-                      <p><strong>Location:</strong> {b.location}</p>
+                      <p>
+                        <strong>Name:</strong> {b.name}
+                      </p>
+                      <p>
+                        <strong>Date:</strong> {b.date}
+                      </p>
+                      <p>
+                        <strong>Guests:</strong> {b.guests}
+                      </p>
+                      <p>
+                        <strong>Budget:</strong> {b.budget}
+                      </p>
+                      <p>
+                        <strong>Location:</strong> {b.location}
+                      </p>
 
                       {b.customization && (
                         <>
-                          <p><strong>Theme:</strong> {b.customization.theme}</p>
-                          <p><strong>Colours:</strong> {b.customization.colors}</p>
+                          <p>
+                            <strong>Theme:</strong> {b.customization.theme}
+                          </p>
+                          <p>
+                            <strong>Colours:</strong> {b.customization.colors}
+                          </p>
                           <p>
                             <strong>Decorations:</strong>{" "}
                             {b.customization.decorations?.join(", ")}
@@ -1036,7 +1105,9 @@ function App() {
                           (b.paymentHistory || []).map((payment, index) => (
                             <p key={payment.id || index}>
                               {payment.type || "Payment"}: ₹
-                              {Number(payment.amount || 0).toLocaleString("en-IN")}
+                              {Number(payment.amount || 0).toLocaleString(
+                                "en-IN"
+                              )}
                               {payment.date ? ` - ${payment.date}` : ""}
                             </p>
                           ))
@@ -1058,7 +1129,6 @@ function App() {
         </section>
       )}
 
-      {/* CUSTOMER LOGIN & REGISTER */}
       {(page === "login" || page === "register") && (
         <section className="section page-section auth-page">
           <div className="auth-card">
@@ -1112,7 +1182,9 @@ function App() {
                 : "Already have an account? "}
               <button
                 className="text-btn"
-                onClick={() => go(page === "login" ? "register" : "login")}
+                onClick={() =>
+                  go(page === "login" ? "register" : "login")
+                }
               >
                 {page === "login" ? "Register" : "Login"}
               </button>
@@ -1125,7 +1197,6 @@ function App() {
         </section>
       )}
 
-      {/* TEAM LOGIN - ADMIN & STAFF */}
       {page === "teamLogin" && (
         <section className="section page-section auth-page">
           <div className="auth-card">
@@ -1167,7 +1238,6 @@ function App() {
         </section>
       )}
 
-      {/* FOOTER */}
       <footer className="footer">
         <div className="footer-top">
           <div>
@@ -1177,7 +1247,9 @@ function App() {
             >
               ✦ Celebrio
             </button>
-            <p>Making your special moments beautiful and unforgettable.</p>
+            <p>
+              Making your special moments beautiful and unforgettable.
+            </p>
           </div>
 
           <div className="footer-links">
