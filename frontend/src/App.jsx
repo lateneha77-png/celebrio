@@ -64,7 +64,7 @@ function App() {
       }
 
       try {
-        const response = await fetch("your url is: ttps://licence-traditional-hartford-experiencing.trycloudflare.com/api/bookings");
+        const response = await fetch("https://western-horses-accompanying-recorders.trycloudflare.com/api/bookings");
 
         if (!response.ok) {
           throw new Error(`Could not load bookings: ${response.status}`);
@@ -160,8 +160,8 @@ function App() {
 
     const endpoint =
       page === "register"
-        ? "your url is: ttps://licence-traditional-hartford-experiencing.trycloudflare.com/api/auth/register"
-        : "your url is: ttps://licence-traditional-hartford-experiencing.trycloudflare.com/api/auth/login";
+        ? "https://western-horses-accompanying-recorders.trycloudflare.com/api/auth/register"
+        : "https://western-horses-accompanying-recorders.trycloudflare.com/api/auth/login";
 
     try {
       const response = await fetch(endpoint, {
@@ -249,7 +249,7 @@ function App() {
       delete bookingPayload.date;
       delete bookingPayload.location;
 
-      const response = await fetch("your url is: ttps://licence-traditional-hartford-experiencing.trycloudflare.com/api/bookings", {
+      const response = await fetch("https://western-horses-accompanying-recorders.trycloudflare.com/api/bookings", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -316,7 +316,7 @@ function App() {
       }
 
       const response = await fetch(
-        `your url is: ttps://licence-traditional-hartford-experiencing.trycloudflare.com/api/bookings/${id}`,
+        `https://western-horses-accompanying-recorders.trycloudflare.com/api/bookings/${id}`,
         {
           method: "PATCH",
           headers: { "Content-Type": "application/json" },
@@ -360,7 +360,7 @@ function App() {
 
     try {
       const response = await fetch(
-        `your url is: ttps://licence-traditional-hartford-experiencing.trycloudflare.com/api/bookings/${id}`,
+        `https://western-horses-accompanying-recorders.trycloudflare.com/api/bookings/${id}`,
         {
           method: "PATCH",
           headers: { "Content-Type": "application/json" },
