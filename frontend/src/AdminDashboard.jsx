@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import PaymentSection from "./PaymentSection";
 
-const API_URL = "https://old-zebras-brake.loca.lt";
+const API_URL = "your url is: https://khaki-cycles-search.loca.lt";
 
 // Elegant event photos - shared with Staff Dashboard
 const EVENT_IMAGES = {

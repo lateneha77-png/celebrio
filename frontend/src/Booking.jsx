@@ -24,7 +24,7 @@ function Booking({ onBack }) {
     try {
       setLoading(true);
 
-      const response = await fetch("https://old-zebras-brake.loca.lt/api/bookings", {
+      const response = await fetch("your url is: https://khaki-cycles-search.loca.lt/api/bookings", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(booking)
