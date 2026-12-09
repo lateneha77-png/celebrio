@@ -157,11 +157,11 @@ function App() {
       return;
     }
 
+    
     const endpoint =
-      page === "register"
-        ? "your url is: https://bids-the-attractions-sales.trycloudflare.com/api/auth/register"
-        : "your url is: https://bids-the-attractions-sales.trycloudflare.com/api/auth/login";
-
+  page === "register"
+    ? "https://bids-the-attractions-sales.trycloudflare.com/api/auth/register"
+    : "https://bids-the-attractions-sales.trycloudflare.com/api/auth/login";
     try {
       const response = await fetch(endpoint, {
         method: "POST",
@@ -248,7 +248,7 @@ function App() {
       delete bookingPayload.date;
       delete bookingPayload.location;
 
-      const response = await fetch("your url is: https://bids-the-attractions-sales.trycloudflare.com/api/bookings", {
+      const response = await fetch(": https://bids-the-attractions-sales.trycloudflare.com/api/bookings", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -315,7 +315,7 @@ function App() {
       }
 
       const response = await fetch(
-        `your url is: https://bids-the-attractions-sales.trycloudflare.com/api/bookings/${id}`,
+        `: https://bids-the-attractions-sales.trycloudflare.com/api/bookings/${id}`,
         {
           method: "PATCH",
           headers: { "Content-Type": "application/json" },
