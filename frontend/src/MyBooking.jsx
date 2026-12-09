@@ -7,7 +7,7 @@ function MyBookings({ onBack }) {
 
   const fetchBookings = async () => {
     try {
-      const response = await fetch("your url is: https://khaki-cycles-search.loca.lt/api/bookings");
+      const response = await fetch("your url is: ttps://licence-traditional-hartford-experiencing.trycloudflare.com/api/bookings");
 
       if (!response.ok) {
         throw new Error("Could not load bookings");
@@ -33,7 +33,7 @@ function MyBookings({ onBack }) {
 
     try {
       const response = await fetch(
-  `your url is: https://khaki-cycles-search.loca.lt/api/bookings/${id}`,
+  `your url is: ttps://licence-traditional-hartford-experiencing.trycloudflare.com/api/bookings/${id}`,
   { method: "DELETE" }
 );
       if (!response.ok) {

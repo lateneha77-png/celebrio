@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import PaymentSection from "./PaymentSection";
 
-const API_URL = "your url is: https://khaki-cycles-search.loca.lt";
+const API_URL = "your url is: ttps://licence-traditional-hartford-experiencing.trycloudflare.com";
 
 // Elegant event photos - shared with Staff Dashboard
 const EVENT_IMAGES = {

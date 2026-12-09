@@ -24,7 +24,7 @@ function Booking({ onBack }) {
     try {
       setLoading(true);
 
-      const response = await fetch("your url is: https://khaki-cycles-search.loca.lt/api/bookings", {
+      const response = await fetch("your url is: ttps://licence-traditional-hartford-experiencing.trycloudflare.com/api/bookings", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(booking)
