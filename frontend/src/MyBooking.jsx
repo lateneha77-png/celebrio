@@ -7,7 +7,7 @@ function MyBookings({ onBack }) {
 
   const fetchBookings = async () => {
     try {
-      const response = await fetch("http://localhost:8080/api/bookings");
+      const response = await fetch("https://old-zebras-brake.loca.lt/api/bookings");
 
       if (!response.ok) {
         throw new Error("Could not load bookings");
@@ -33,7 +33,7 @@ function MyBookings({ onBack }) {
 
     try {
       const response = await fetch(
-  `http://localhost:8080/api/bookings/${id}`,
+  `https://old-zebras-brake.loca.lt/api/bookings/${id}`,
   { method: "DELETE" }
 );
       if (!response.ok) {

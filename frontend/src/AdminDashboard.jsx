@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import PaymentSection from "./PaymentSection";
 
-const API_URL = "http://localhost:8080";
+const API_URL = "https://old-zebras-brake.loca.lt";
 
 // Elegant event photos - shared with Staff Dashboard
 const EVENT_IMAGES = {

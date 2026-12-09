@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-const API_URL = "http://localhost:8080";
+const API_URL = "https://old-zebras-brake.loca.lt";
 
 const tasks = [
   "Stage Decoration",

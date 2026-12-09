@@ -64,7 +64,7 @@ function App() {
       }
 
       try {
-        const response = await fetch("http://localhost:8080/api/bookings");
+        const response = await fetch("https://old-zebras-brake.loca.lt/api/bookings");
 
         if (!response.ok) {
           throw new Error(`Could not load bookings: ${response.status}`);
@@ -160,8 +160,8 @@ function App() {
 
     const endpoint =
       page === "register"
-        ? "http://localhost:8080/api/auth/register"
-        : "http://localhost:8080/api/auth/login";
+        ? "https://old-zebras-brake.loca.lt/api/auth/register"
+        : "https://old-zebras-brake.loca.lt/api/auth/login";
 
     try {
       const response = await fetch(endpoint, {
@@ -249,7 +249,7 @@ function App() {
       delete bookingPayload.date;
       delete bookingPayload.location;
 
-      const response = await fetch("http://localhost:8080/api/bookings", {
+      const response = await fetch("https://old-zebras-brake.loca.lt/api/bookings", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -316,7 +316,7 @@ function App() {
       }
 
       const response = await fetch(
-        `http://localhost:8080/api/bookings/${id}`,
+        `https://old-zebras-brake.loca.lt/api/bookings/${id}`,
         {
           method: "PATCH",
           headers: { "Content-Type": "application/json" },
@@ -360,7 +360,7 @@ function App() {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/api/bookings/${id}`,
+        `https://old-zebras-brake.loca.lt/api/bookings/${id}`,
         {
           method: "PATCH",
           headers: { "Content-Type": "application/json" },
