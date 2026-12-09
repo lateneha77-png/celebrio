@@ -64,8 +64,7 @@ function App() {
       }
 
       try {
-        const response = await fetch("your url is: https://bids-the-attractions-sales.trycloudflare.com/api/bookings");
-
+        const response = await fetch("https://sussex-registered-project-money.trycloudflare.com/api/bookings");
         if (!response.ok) {
           throw new Error(`Could not load bookings: ${response.status}`);
         }
