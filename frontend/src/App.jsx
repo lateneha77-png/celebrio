@@ -4,6 +4,8 @@ import "./App.css";
 import AdminDashboard from "./AdminDashboard";
 import StaffDashboard from "./StaffDashboard";
 
+const API_URL = "http://localhost:8080";
+
 const packages = [
   {
     name: "Birthday Celebration",
@@ -23,25 +25,18 @@ const packages = [
   {
     name: "Anniversary",
     price: "₹6,000 onwards",
-    image:"https://images.unsplash.com/photo-1759335514530-43ac3c515a72?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1759335514530-43ac3c515a72?auto=format&fit=crop&w=800&q=80",
   },
 ];
 
-
-  const gallery = [
- "https://planwithyolo.com/wp-content/uploads/pwy/wedding-decor-pune-07-1280.webp",
-
-   "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80",
-
+const gallery = [
+  "https://planwithyolo.com/wp-content/uploads/pwy/wedding-decor-pune-07-1280.webp",
+  "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80",
   "https://planwithyolo.com/wp-content/uploads/pwy/corporate-event-pune-08-973.webp",
-
   "https://planwithyolo.com/wp-content/uploads/pwy/birthday-decor-pune-02-720.webp",
-
   "https://planwithyolo.com/wp-content/uploads/pwy/birthday-decor-pune-03-720.webp",
-
-  "https://planwithyolo.com/wp-content/uploads/pwy/haldi-mehendi-decor-pune-10-828.webp"
+  "https://planwithyolo.com/wp-content/uploads/pwy/haldi-mehendi-decor-pune-10-828.webp",
 ];
-
 
 function App() {
   const [page, setPage] = useState("welcome");
@@ -64,7 +59,7 @@ function App() {
       }
 
       try {
-        const response = await fetch("https://western-horses-accompanying-recorders.trycloudflare.com/api/bookings");
+        const response = await fetch(`${API_URL}/api/bookings`);
 
         if (!response.ok) {
           throw new Error(`Could not load bookings: ${response.status}`);
@@ -160,8 +155,8 @@ function App() {
 
     const endpoint =
       page === "register"
-        ? "https://western-horses-accompanying-recorders.trycloudflare.com/api/auth/register"
-        : "https://western-horses-accompanying-recorders.trycloudflare.com/api/auth/login";
+        ? `${API_URL}/api/auth/register`
+        : `${API_URL}/api/auth/login`;
 
     try {
       const response = await fetch(endpoint, {
@@ -249,7 +244,7 @@ function App() {
       delete bookingPayload.date;
       delete bookingPayload.location;
 
-      const response = await fetch("https://western-horses-accompanying-recorders.trycloudflare.com/api/bookings", {
+      const response = await fetch(`${API_URL}/api/bookings`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -316,7 +311,7 @@ function App() {
       }
 
       const response = await fetch(
-        `https://western-horses-accompanying-recorders.trycloudflare.com/api/bookings/${id}`,
+        `${API_URL}/api/bookings/${id}`,
         {
           method: "PATCH",
           headers: { "Content-Type": "application/json" },
@@ -360,7 +355,7 @@ function App() {
 
     try {
       const response = await fetch(
-        `https://western-horses-accompanying-recorders.trycloudflare.com/api/bookings/${id}`,
+        `${API_URL}/api/bookings/${id}`,
         {
           method: "PATCH",
           headers: { "Content-Type": "application/json" },
